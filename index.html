@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Concept,Spacing,Sizing</title>
+    <!-- cdn tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- custom css -->
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- header of the page -->
+    <header>
+     <h1 class="text-center p-5 text-3xl underline underline-offset-10 decoration-dashed ">Core Concept,Spacing ,Sizing</h1>
+    </header>
+    <!-- main content of the page -->
+    <main>
+
+    <!-- core concept -->
+    <section class="m-5 p-5 border-4 border-blue-500">
+        <h2 class="text-2xl underline underline-offset-8 decoration-dotted">Core Concept</h2>
+        <p class="mt-3">Tailwind CSS is a utility-first CSS framework that provides low-level utility classes to build custom designs directly in your HTML. It emphasizes rapid development and flexibility by allowing developers to compose styles using predefined classes without writing custom CSS.</p>  
+    </section>
+        <!-- difference between classes and custom css -->
+
+        <!-- button styling -->
+        <div class="mt-5">
+            <h1 class="p-5 text-2xl ">Tailwind Button:</h1>
+            <button class="bg-blue-500 hover:bg-blue-700 text-white font-[600] py-2 px-4 rounded cursor-pointer ml-8 font-cursive">
+                Tailwind Button
+            </button><br/>
+          <!-- custom with css -->
+             <button class="custom-btn">
+                Custom CSS Button
+            </button> 
+
+        </div>
+
+        <!-- card style with tailwind -->
+         <section id="cards">
+
+             <div class="mt-10">
+                 <h1 class="p-5 text-2xl ">Tailwind Card:</h1>
+                 <div class="max-w-sm rounded overflow-hidden shadow-lg border-4 border-green-500 ml-8">
+                     <img class="w-full" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2FyZHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Sunset in the mountains">
+                     <div class="px-6 py-4">
+                         <div class="font-bold text-xl mb-2">Mountain Sunset</div>
+                    <p class="text-gray-700 text-base">
+                        Experience the breathtaking beauty of a mountain sunset with vibrant colors and serene landscapes.
+                    </p>
+                </div>
+                <div class="px-6 pt-4 pb-2">
+                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">#nature</span>
+                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">#sunset</span>
+                    <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">#mountains</span>
+                </div>
+            </div>
+
+            </div>
+            <!-- custom with css -->
+            <div class="mt-10">
+                <h1 class="p-5 text-2xl ">Custom CSS Card:</h1>
+                <div class="custom-card">
+                    <img class="custom-card-img" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2FyZHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Sunset in the mountains">
+                    <div class="custom-card-content">
+                        <div class="custom-card-title">Mountain Sunset</div>
+                        <p class="custom-card-text">
+                            Experience the breathtaking beauty of a mountain sunset with vibrant colors and serene landscapes.
+                        </p>
+                    </div>
+                    <div class="custom-card-tags">
+                        <span class="custom-card-tag">#nature</span>
+                        <span class="custom-card-tag">#sunset</span>
+                        <span class="custom-card-tag">#mountains</span>
+                    </div>
+                </div>
+        </section>
+
+
+        <!-- hover and its state -->
+
+        <h1 class="text-center text-3xl m-20">Hover and Its State</h1>
+      <!-- hover state -->
+        <div>
+            <h1 class="text-2xl m-5">Hover State:</h1>
+            <button class="bg-green-500 hover:bg-green-700 text-white font-[600] py-2 px-4 rounded ml-8 cursor-pointer">
+                Hover Me
+            </button>
+            <!-- focus state -->
+            <div class="mt-10">
+                <h1 class="text-2xl m-5">Focus State:</h1>
+                <input type="text" placeholder="Focus on me" class="border-2 border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 ml-8 p-2 rounded"/> 
+        </div>
+        <!-- active state -->
+        <div class="mt-10 mb-20">
+            <h1 class="text-2xl m-5">Active State:</h1>
+            <button class="bg-red-300 active:bg-red-700 text-white font-[600] py-2 px-4 rounded ml-8 cursor-pointer">
+                Active Me
+            </button>
+        </div>
+        <!-- disable state -->
+        <div class="mb-20">
+            <h1 class="text-2xl m-5">Disabled State:</h1>
+            <button class="bg-gray-400 text-white font-[600] py-2 px-4 rounded ml-8 cursor-not-allowed" disabled>
+                Disabled Button
+            </button>
+        </div>
+
+        <!-- required state  -->
+        <div class="mb-20">
+            <h1 class="text-2xl m-5">Required State:</h1>
+            <form class="ml-8">
+                <label for="name" class="block mb-2">Name:*</label>
+                <input type="text" id="name" name="name" required class="border-2 border-gray-300 p-2 rounded w-64"/>
+                <button type="submit" class="bg-blue-500 hover:bg-blue-700 text-white font-[600] py-2 px-4 rounded ml-4 cursor-pointer">
+                    Submit
+                </button>
+            </form>
+              
+        </div>
+            <!-- paceholder -->
+        <div class="mb-20">
+            <h1 class="text-2xl m-5">Placeholder:</h1>
+            <input type="text" placeholder="Enter your text here" class="border-2 border-gray-300 p-2 rounded w-64 ml-8"/>
+        </div>
+        <!-- invalid -->
+        <div class="mb-20">
+            <h1 class="text-2xl m-5">Invalid State:</h1>
+            <input type="text" placeholder="Invalid input" class="border-2 border-red-500 p-2 rounded w-64 ml-8"/>
+            <p class="text-red-500 ml-8 mt-2">Please enter a valid value.</p>
+        </div>
+        <!-- color -->
+        <h1 class="text-2xl m-5">Color Example:</h1>
+        <div class="mb-20 flex">
+            <div class="w-32 h-32 bg-purple-500 ml-8 text-white text-center leading-32">how are you</div>    
+            <div class="w-32 h-32 bg-yellow-500 ml-8 text-sky=700 text-center leading-32">how are you</div>    
+            <div class="w-32 h-32 bg-gray-500 ml-8 text-white text-center leading-32">how are you</div>    
+            <div class="w-32 h-32 bg-pink-500 ml-8 text-white text-center leading-32">how are you</div>    
+            <div class="w-32 h-32 bg-sky-500 ml-8 text-white text-center leading-32">how are you</div>    
+            <div class="w-32 h-32 bg-orange-500 ml-8 text-white text-center leading-32">how are you</div>    
+            <div class="w-32 h-32 bg-blue-500 ml-8 text-white text-center leading-32">how are you</div>    
+            <div class="w-32 h-32 bg-black ml-8 text-white text-center leading-32">how are you</div>    
+        </div>
+
+
+        <!-- spacing -->
+         <!-- margin -->
+        <h1 class="text-2xl m-5">margin:</h1>
+        <div class="mb-20 flex">
+            <div class="w-32 h-32 bg-red-500 m-2 text-white text-center leading-32">m-2</div>    
+            <div class="w-32 h-32 bg-red-500 m-4 text-white text-center leading-32">m-4</div>    
+            <div class="w-32 h-32 bg-red-500 m-6 text-white text-center leading-32">m-6</div>    
+            <div class="w-32 h-32 bg-red-500 m-8 text-white text-center leading-32">m-8</div>    
+            <div class="w-32 h-32 bg-red-500 m-10 text-white text-center leading-32">m-10</div>    
+            <div class="w-32 h-32 bg-red-500 m-12 text-white text-center leading-32">m-12</div>    
+            <div class="w-32 h-32 bg-red-500 m-16 text-white text-center leading-32">m-16</div>
+        </div>
+        <!-- padding -->
+        <h1 class="text-2xl m-5">padding:</h1>
+        <div class="mb-20 flex">
+            <div class="bg-green-500 p-2 text-white text-center leading-8">p-2</div>    
+            <div class="bg-green-500 p-4 text-white text-center leading-8 ml-5">p-4</div>    
+            <div class="bg-green-500 p-6 text-white text-center leading-8 ml-5">p-6</div>    
+            <div class="bg-green-500 p-8 text-white text-center leading-8 ml-5">p-8</div>    
+            <div class="bg-green-500 p-10 text-white text-center leading-8 ml-5">p-10</div>    
+            <div class="bg-green-500 p-12 text-white text-center leading-8 ml-5">p-12</div>    
+            <div class="bg-green-500 p-16 text-white text-center leading-8 ml-5">p-16</div>
+        </div>
+
+        <!-- sizing -->
+        <h1 class="text-2xl m-5">sizing:</h1>
+        <div class="mb-20 flex">
+            <div class="bg-yellow-500 w-16 h-16 text-white text-center leading-16">w-16 h-16</div>    
+            <div class="bg-yellow-500 w-24 h-24 text-white text-center leading-24 ml-5">w-24 h-24</div>    
+            <div class="bg-yellow-500 w-32 h-32 text-white text-center leading-32 ml-5">w-32 h-32</div>    
+            <div class="bg-yellow-500 w-40 h-40 text-white text-center leading-40 ml-5">w-40 h-40</div>    
+            <div class="bg-yellow-500 w-48 h-48 text-white text-center leading-48 ml-5">w-48 h-48</div>    
+            <div class="bg-yellow-500 w-56 h-56 text-white text-center leading-56 ml-5">w-56 h-56</div>    
+            <div class="bg-yellow-500 w-64 h-64 text-white text-center leading-64 ml-5">w-64 h-64</div> 
+        </div>
+        <!-- min height -->
+        <h1 class="text-2xl m-5">min-height:</h1>
+        
+        <div class="mb-20 flex">
+            <div class="bg-pink-500 min-h-16 w-32 text-white text-center leading-16">min-h-16</div>    
+            <div class="bg-pink-500 min-h-24 w-32 text-white text-center leading-24 ml-5">min-h-24</div>    
+            <div class="bg-pink-500 min-h-32 w-32 text-white text-center leading-32 ml-5">min-h-32</div>    
+            <div class="bg-pink-500 min-h-40 w-32 text-white text-center leading-40 ml-5">min-h-40</div>    
+            <div class="bg-pink-500 min-h-48 w-32 text-white text-center leading-48 ml-5">min-h-48</div>    
+            <div class="bg-pink-500 min-h-56 w-32 text-white text-center leading-56 ml-5">min-h-56</div>    
+            <div class="bg-pink-500 min-h-64 w-32 text-white text-center leading-64 ml-5">min-h-64</div>
+        </div>
+              <!-- min width -->
+        <h1 class="text-2xl m-5">min-width:</h1>
+        <div class="mb-20 flex">
+            <div class="bg-sky-500 min-w-16 h-32 text-white text-center leading-32">min-w-16</div>    
+            <div class="bg-sky-500 min-w-24 h-32 text-white text-center leading-32 ml-5">min-w-24</div>    
+            <div class="bg-sky-500 min-w-32 h-32 text-white text-center leading-32 ml-5">min-w-32</div>    
+            <div class="bg-sky-500 min-w-40 h-32 text-white text-center leading-32 ml-5">min-w-40</div>    
+            <div class="bg-sky-500 min-w-48 h-32 text-white text-center leading-32 ml-5">min-w-48</div>    
+            <div class="bg-sky-500 min-w-52 h-32 text-white text-center leading-32 ml-5">min-w-56</div>    
+            <div class="bg-sky-500 min-w-56 h-32 text-white text-center leading-32 ml-5">min-w-64</div>
+        </div>
+    </main>
+    <!-- footer of the page -->
+    <footer class="bg-black mt-10">
+      <p class="text-center p-4 text-white">&copy;All Rights are Reserved</p>
+    </footer>
+</body>
+</html>
